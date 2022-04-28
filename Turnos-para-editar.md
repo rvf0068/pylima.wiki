@@ -1,0 +1,2 @@
+Lunes: Karen
+Martes: Rosa
